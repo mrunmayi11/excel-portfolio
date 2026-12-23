@@ -1,4 +1,7 @@
-# Excel Data Analytics Portfolio
+# Excel Data Analytics Portfolio 
+## Project Report
+
+[View Excel Project Report (PDF)](./Daily%20Brew.pdf)
 
 Welcome to my Excel Data Analytics Portfolio.
 
